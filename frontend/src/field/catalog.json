@@ -1,0 +1,146 @@
+[
+  {
+    "key": "boundary",
+    "title": "界桩闭合",
+    "target": "quadrat",
+    "product": "样方初设",
+    "unit": "边长（米）",
+    "desc": "东西南北四边，按东、西、南、北抄录。"
+  },
+  {
+    "key": "flora",
+    "title": "标本鉴定",
+    "target": "plant_species",
+    "product": "标本名录",
+    "unit": "相符特征数",
+    "desc": "按鉴定表统计各候选名匹配的形态特征。"
+  },
+  {
+    "key": "transect",
+    "title": "截线覆盖",
+    "target": "cover_survey",
+    "product": "盖度底表",
+    "unit": "截长（厘米）",
+    "desc": "在十米样线上依次读取四段互不重叠的截长。"
+  },
+  {
+    "key": "regrowth",
+    "title": "更新样带",
+    "target": "seedling_log",
+    "product": "育苗清点",
+    "unit": "幼苗数",
+    "desc": "四块子样方按坡位清点出苗株数。"
+  },
+  {
+    "key": "acidity",
+    "title": "土层剖面",
+    "target": "soil_sample",
+    "product": "分层送检",
+    "unit": "酸碱度",
+    "desc": "各层深度单位为厘米。"
+  },
+  {
+    "key": "litter",
+    "title": "落叶收集框",
+    "target": "litter_layer",
+    "product": "样框复核",
+    "unit": "厚度（毫米）",
+    "desc": "依次量取四个角的凋落物厚度。"
+  },
+  {
+    "key": "sky",
+    "title": "林窗拼片",
+    "target": "canopy_photo",
+    "product": "补拍工单",
+    "unit": "天空像素",
+    "desc": "各方向均取一万像素的中心区。"
+  },
+  {
+    "key": "climbers",
+    "title": "攀附关系",
+    "target": "liana_survey",
+    "product": "挂靠登记",
+    "unit": "藤径（毫米）",
+    "desc": "宿主编号与胸径测定名册一致。"
+  },
+  {
+    "key": "girth",
+    "title": "树干围尺",
+    "target": "dbh_measure",
+    "product": "围尺换算",
+    "unit": "围长（厘米）",
+    "desc": "沿固定测线重复读数，依测次顺排。"
+  },
+  {
+    "key": "incursion",
+    "title": "外来种斑块",
+    "target": "invasive_sp",
+    "product": "围控登记",
+    "unit": "占地（平方米）",
+    "desc": "四块相邻网格分别估测外来种分布。"
+  },
+  {
+    "key": "weather",
+    "title": "林下温度带",
+    "target": "microclimate",
+    "product": "高温摘录",
+    "unit": "气温（℃）",
+    "desc": "与湿度记录按时刻对应。"
+  },
+  {
+    "key": "flower",
+    "title": "花期日历",
+    "target": "phenology",
+    "product": "盛花登记",
+    "unit": "开花枝数",
+    "desc": "本月固定树冠复访，日期为月内自然日。"
+  },
+  {
+    "key": "parcel",
+    "title": "资料分卷",
+    "target": "volunteer_mgr",
+    "product": "分卷派工",
+    "unit": "未校对页数",
+    "desc": "按资料来源拆分校对工作。"
+  },
+  {
+    "key": "gauge",
+    "title": "校准偏差",
+    "target": "equip_calib",
+    "product": "仪器复核",
+    "unit": "实测长度（厘米）",
+    "desc": "按量块标称尺寸读取游标卡尺。"
+  },
+  {
+    "key": "annual",
+    "title": "年度复访率",
+    "target": "season_report",
+    "product": "年报草案",
+    "unit": "复访次数",
+    "desc": "每季应至少复访一次，空缺记零。"
+  },
+  {
+    "key": "roster",
+    "title": "轮值排班",
+    "target": "volunteer_mgr",
+    "product": "值班安排",
+    "unit": "可用小时",
+    "desc": "志愿者自行填报的本日可用时长。"
+  },
+  {
+    "key": "disturbance",
+    "title": "干扰巡查",
+    "target": "threat_log",
+    "product": "保护站登记",
+    "unit": "现场痕迹数",
+    "desc": "同一条巡线上分别清点三类痕迹。"
+  },
+  {
+    "key": "ridge",
+    "title": "山脊里程",
+    "target": "trail_plan",
+    "product": "踏查排线",
+    "unit": "海拔（米）",
+    "desc": "沿线各站点按实际抵达顺序记录。"
+  }
+]
